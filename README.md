@@ -34,7 +34,7 @@ Checkout to target version:
 ```bash
 pushd .
 cd makefile-git-crypt
-git fetch -a && git checkout v0.16.0
+git fetch -a && git checkout v0.17.0
 git submodule update --recursive --init 
 popd
 ```
@@ -71,7 +71,7 @@ include $(CURDIR)/makefile-git-crypt/include.mk.full.inc
 ## Update as submodule
 
 ```bash
-make common/git/submodule/upgrade SUBMODULE_DIR="makefile-git-crypt" CHECKOUT_TO="v0.16.0"
+make common/git/submodule/upgrade SUBMODULE_DIR="makefile-git-crypt" CHECKOUT_TO="v0.17.0"
 ```
 
 or to latest tag:
@@ -91,7 +91,7 @@ or manually:
 ```bash
 pushd .
 cd makefile-git-crypt
-git fetch -a && git checkout v0.16.0
+git fetch -a && git checkout v0.17.0
 git submodule update --recursive
 popd
 ```
